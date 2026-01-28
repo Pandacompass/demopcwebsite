@@ -1,0 +1,7 @@
+{
+  "name": "Panda Compass Expeditions",
+  "description": "A high-end adventure travel platform for rugged 4x4 and motorcycle expeditions across the Himalayas and Gobi Desert, featuring gear analysis and route planning.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
